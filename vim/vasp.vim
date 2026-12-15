@@ -13,7 +13,7 @@ function! RunEXE(type)
 	execute 'cd ' . g:basedir
 	call system('wineserver -p')
 	call system('WINEDEBUG=-all wine ' . a:type . ' ' . expand('%'))
-	!redraw
+	"!redraw
 endfunction
 
 nnoremap <leader>v :call RunEXE('vasp64.exe')<cr>jk

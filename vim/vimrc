@@ -7,10 +7,11 @@ autocmd BufReadPost *
 nnoremap <SPACE> <Nop>
 let mapleader = ' '
 
+nnoremap <leader>e :Explore<cr>
 source ~/.config/vim/plugins.vim
 source ~/.config/vim/vasp.vim
 
-syntax on
+"syntax on
 filetype plugin indent on
 set number
 "set relativenumber
@@ -18,8 +19,17 @@ set hidden
 set tabstop=4
 set shiftwidth=4
 set softtabstop=4
-set smartindent
 set showmatch
+set splitbelow
+set splitright
 set backspace=indent,eol,start
-
-colorscheme unokai
+set clipboard=unnamed,unnamedplus
+set undofile
+set undodir=~/.config/vim/undo//
+set swapfile
+set directory=~/.config/vim/swap//
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set shortmess-=S
